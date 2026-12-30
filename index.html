@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banff National Park Guide | Stay Safe & Leave No Trace</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <h1>Banff National Park</h1>
+      <p class="subtitle">Essential rules for visitors — protect the wildlife, prevent fires, leave no trace</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#wildlife">Wildlife & Bears</a>
+    <a href="#fires">Fires</a>
+    <a href="#litter">Litter & Garbage</a>
+    <a href="#quiz">Take the Quiz</a>
+  </nav>
+
+  <main>
+    <section id="wildlife" class="card">
+      <h2>🐻 Wildlife & Bears</h2>
+      <p>It is <strong>illegal</strong> to feed, entice, or disturb any wildlife in Banff National Park. Fines can reach <strong>$25,000</strong>.</p>
+      <ul>
+        <li><strong>Safe distances:</strong> 100 metres from bears, wolves, cougars & coyotes; 30 metres from elk, deer, sheep & moose.</li>
+        <li>Never approach wildlife. Stay in your vehicle if animals are beside the road — take a quick photo and move on.</li>
+        <li>Always carry bear spray when hiking and know how to use it. Keep it accessible.</li>
+        <li>Store all food, coolers, garbage, and scented items (toiletries, etc.) in wildlife-proof bins, food lockers, or a hard-sided vehicle. Never leave them in tents or open truck beds.</li>
+        <li>Report bear, cougar, wolf, or coyote sightings/encounters to Banff Dispatch: <strong>403-762-1470</strong>.</li>
+      </ul>
+    </section>
+
+    <section id="fires" class="card">
+      <h2>🔥 Campfires & Fire Safety</h2>
+      <p>Fires are only allowed in designated fire pits or boxes provided by Parks Canada. Random fires are prohibited.</p>
+      <ul>
+        <li>Check current fire restrictions and bans before lighting anything — bans override normal rules.</li>
+        <li>Use only local firewood (purchased in the park) to prevent invasive insects.</li>
+        <li>Keep fires small, never leave them unattended, and fully extinguish with water until cool to the touch.</li>
+        <li>A fire permit is required in most road-accessible campgrounds (fees apply).</li>
+        <li>Report wildfires, illegal campfires, or suspicious smoke immediately: <strong>403-762-4506</strong>.</li>
+      </ul>
+    </section>
+
+    <section id="litter" class="card">
+      <h2>🗑️ Litter & Garbage</h2>
+      <p>Leave nothing behind. Littering is a chargeable offence.</p>
+      <ul>
+        <li>Dispose of all garbage, recycling, and food waste (including banana peels and apple cores) only in wildlife-proof bins.</li>
+        <li>Never leave garbage on the ground, in fire pits, or in the bed of a truck.</li>
+        <li>How to use wildlife-proof bins: push the handle fully back to release the latch, open the lid, dispose, and close tightly.</li>
+        <li>In townsite: call Bylaw Services 403-763-1218 for garbage left out. Elsewhere: Banff Dispatch 403-762-1470.</li>
+        <li>Pack out everything you pack in, especially in the backcountry.</li>
+      </ul>
+    </section>
+
+    <section id="quiz" class="card quiz">
+      <h2>📝 Quick Safety Quiz</h2>
+      <p>Test your knowledge before you explore!</p>
+      <form id="quiz-form">
+        <div class="question">
+          <p>1. How far should you stay from a bear?</p>
+          <label><input type="radio" name="q1" value="a"> 30 metres</label>
+          <label><input type="radio" name="q1" value="b"> 100 metres</label>
+          <label><input type="radio" name="q1" value="c"> As close as you want for a photo</label>
+        </div>
+        <div class="question">
+          <p>2. Where can you light a campfire?</p>
+          <label><input type="radio" name="q2" value="a"> Anywhere in the park</label>
+          <label><input type="radio" name="q2" value="b"> Only in designated Parks Canada fire pits/boxes (and check for bans)</label>
+          <label><input type="radio" name="q2" value="c"> In a rock circle you build yourself</label>
+        </div>
+        <div class="question">
+          <p>3. What should you do with food scraps and wrappers?</p>
+          <label><input type="radio" name="q3" value="a"> Leave them on the ground — animals will eat them</label>
+          <label><input type="radio" name="q3" value="b"> Put them in a wildlife-proof garbage bin</label>
+          <label><input type="radio" name="q3" value="c"> Burn them in the fire pit</label>
+        </div>
+        <div class="question">
+          <p>4. Is it okay to feed a chipmunk or ground squirrel?</p>
+          <label><input type="radio" name="q4" value="a"> Yes, they're small and cute</label>
+          <label><input type="radio" name="q4" value="b"> No — feeding any wildlife is illegal and harmful</label>
+          <label><input type="radio" name="q4" value="c"> Only if it's organic food</label>
+        </div>
+        <button type="button" onclick="checkQuiz()">Submit Answers</button>
+      </form>
+      <div id="result"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Information based on Parks Canada guidelines for Banff National Park. Always check the latest rules and conditions at <a href="https://www.pc.gc.ca/en/pn-np/ab/banff" target="_blank">pc.gc.ca/banff</a>.</p>
+    <p>Stay safe and leave no trace!</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
